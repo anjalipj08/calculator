@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="./1_script.js"></script>
+</head>
+<body>
+    <h1 style="text-align: center;">Calculator</h1>
+    <div  style="background-color: rgb(248, 185, 185); width:200px; height: 200px; border-radius: 10px; margin-left: 530px;">
+        <input id="data" type="text" placeholder="Enter" style="margin: 10px;">
+        <div class="b" >
+            <button onclick="displayNum(7)">7</button>
+            <button onclick="displayNum(8)">8</button>
+            <button onclick="displayNum(9)">9</button>
+            <button onclick="displayNum(`*`)">*</button>
+        </div>
+        <div class="b" >
+            <button onclick="displayNum(4)">4</button>
+            <button onclick="displayNum(5)">5</button>
+            <button onclick="displayNum(6)">6</button>
+            <button onclick="displayNum(`-`)">-</button>
+        </div>
+        <div class="b" >
+            <button onclick="displayNum(1)">1</button>
+            <button onclick="displayNum(2)">2</button>
+            <button onclick="displayNum(3)">3</button>
+            <button onclick="displayNum(`+`)">+</button>
+        </div>
+        <div class="b" >
+
+            <button  onclick="clearData()">AC</button>
+            <button onclick="displayNum(0)">0</button>
+            <button onclick="displayNum(`/`)">/</button>
+            <button onclick="eq()">=</button>
+        </div>
+        <div style="margin-left: 19px;">
+            <button onclick="del()"><i class="fa-solid fa-delete-left"></i></button>
+        </div>
+
+    </div>
+
+    <style>
+        .b{
+            display: flex; justify-content: space-evenly;
+            margin-bottom: 10px;
+        }
+    </style>
+
+    
+</body>
+</html>
