@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>calculator</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <script src="./1_script.js"></script>
+    <script src="./script.js"></script>
 </head>
-<body>
+<body >
     <h1 style="text-align: center;">Calculator</h1>
-    <div  style="background-color: rgb(248, 185, 185); width:200px; height: 200px; border-radius: 10px; margin-left: 530px;">
-        <input id="data" type="text" placeholder="Enter" style="margin: 10px;">
+    <div  style="background-color: white; width:400px; height:400px; border-radius: 10px; margin:50px 400px; padding: 10px; border: 1px solid grey;">
+        <input id="data" type="text" placeholder="Enter Data" >
         <div class="b" >
             <button onclick="displayNum(7)">7</button>
             <button onclick="displayNum(8)">8</button>
@@ -37,15 +37,39 @@
             <button onclick="eq()">=</button>
         </div>
         <div style="margin-left: 19px;">
-            <button onclick="del()"><i class="fa-solid fa-delete-left"></i></button>
+            <button onclick="del()" ><i class="fa-solid fa-delete-left"></i></button>
         </div>
 
     </div>
 
     <style>
+        body{
+            background-color: rgb(207, 220, 233);
+        }
+        input{
+            margin: 30px 20px; 
+            padding: 20px; 
+            width: 310px; 
+            font-size: large;
+            background-color:rgb(207, 220, 233) ;
+             border: 1px solid gray;
+            border-radius: 10px;
+        }
+
         .b{
             display: flex; justify-content: space-evenly;
             margin-bottom: 10px;
+        }
+        button{
+            color: white;
+            background-color: rgb(92, 136, 184);
+            border: none;
+            border-radius: 10px;
+            padding:10px 30px;
+            font-size: large;
+        }
+        button:hover{
+            background-color: rgb(52, 88, 126);
         }
     </style>
 
